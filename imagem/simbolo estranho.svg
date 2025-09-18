@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="simbolo estranho.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.71891835"
+     inkscape:cx="396.42889"
+     inkscape:cy="227.42499"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <ellipse
+       style="fill:#e6e6e6;stroke-width:0.261363"
+       id="path4"
+       cx="114.45724"
+       cy="108.01673"
+       rx="48.211895"
+       ry="22.2658" />
+    <path
+       sodipodi:type="spiral"
+       style="fill:#800080;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583"
+       id="path7"
+       sodipodi:cx="149.78812"
+       sodipodi:cy="101.20818"
+       sodipodi:expansion="1"
+       sodipodi:revolution="3"
+       sodipodi:radius="21.735575"
+       sodipodi:argument="-16.201904"
+       sodipodi:t0="0.052606471"
+       d="m 148.78338,100.66233 c -0.41319,-1.374892 1.31085,-2.189897 2.41526,-2.050463 2.27193,0.286836 3.31471,2.853943 2.77738,4.871513 -0.83275,3.12677 -4.42465,4.47963 -7.32777,3.50429 -3.9842,-1.33855 -5.65859,-6.00403 -4.2312,-9.784026 1.82938,-4.844559 7.587,-6.844241 12.24028,-4.958115 5.70682,2.313159 8.03358,9.171871 5.68503,14.696541 -2.79306,6.5703 -10.75788,9.22518 -17.1528,6.41194 -7.43459,-3.27061 -10.41825,-12.34462 -7.13885,-19.609056 3.74663,-8.299452 13.93187,-11.612326 22.06531,-7.865763 9.16472,4.221608 12.80713,15.519499 8.59267,24.521569 -4.69583,10.03028 -17.1074,14.00248 -26.97782,9.31959 -3.74804,-1.77821 -6.924,-4.66608 -9.0803,-8.20734"
+       transform="translate(-33.858736,5.8884758)" />
+  </g>
+</svg>
